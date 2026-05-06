@@ -1,16 +1,16 @@
-Repositorio:
+Que es Repositorio:
 Es como una carpeta donde guardo mi proyecto y todos los cambios que voy haciendo.
  Ahí se organizan los archivos y se puede ver cómo ha ido evolucionando el trabajo.
 
 
 
-Commit:
+Que es Commit:
 Es cuando guardo los cambios que hice en el proyecto.
  Es como tomar una foto de cómo está el trabajo en ese momento para no perder lo que hice.
 
 
 
 
-Push:
+Que es Push:
 Es cuando envío mis cambios a internet, por ejemplo a GitHub.
  Sirve para guardar el proyecto en la nube o compartirlo con otras personas.
